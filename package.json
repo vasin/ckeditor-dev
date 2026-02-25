@@ -1,0 +1,77 @@
+{
+  "_from": "git://github.com/zipp3r/ckeditor-dev.git#t/12542",
+  "_id": "ckeditor4-dev@4.15.0",
+  "_inBundle": false,
+  "_integrity": "",
+  "_location": "/ckeditor-dev",
+  "_phantomChildren": {},
+  "_requested": {
+    "type": "git",
+    "raw": "ckeditor-dev@git://github.com/zipp3r/ckeditor-dev.git#t/12542",
+    "name": "ckeditor-dev",
+    "escapedName": "ckeditor-dev",
+    "rawSpec": "git://github.com/zipp3r/ckeditor-dev.git#t/12542",
+    "saveSpec": "git://github.com/zipp3r/ckeditor-dev.git#t/12542",
+    "fetchSpec": "git://github.com/zipp3r/ckeditor-dev.git",
+    "gitCommittish": "t/12542"
+  },
+  "_requiredBy": [
+    "#DEV:/"
+  ],
+  "_resolved": "git://github.com/zipp3r/ckeditor-dev.git#0c94e5c497115be7f4747ff778231ff5e9c1c0d1",
+  "_spec": "ckeditor-dev@git://github.com/zipp3r/ckeditor-dev.git#t/12542",
+  "_where": "/Users/m.trusov/Documents/projects/wysiwyg",
+  "author": {
+    "name": "CKSource",
+    "url": "https://cksource.com/"
+  },
+  "bugs": {
+    "url": "https://github.com/ckeditor/ckeditor4/issues"
+  },
+  "bundleDependencies": false,
+  "deprecated": false,
+  "description": "The development version of CKEditor - JavaScript WYSIWYG web text editor.",
+  "devDependencies": {
+    "benderjs": "0.4.3",
+    "benderjs-coverage": "^0.2.2",
+    "benderjs-jquery": "^0.3.0",
+    "benderjs-sinon": "^0.3.1",
+    "benderjs-yui": "^0.3.2",
+    "benderjs-yui-beautified": "0.1.2",
+    "cksource-samples-framework": "^1.0.1",
+    "grunt": "^1.0.1",
+    "grunt-contrib-concat": "^1.0.0",
+    "grunt-contrib-imagemin": "^2.0.1",
+    "grunt-contrib-jshint": "^1.0.0",
+    "grunt-contrib-less": "^2.0.0",
+    "grunt-contrib-watch": "^1.0.0",
+    "grunt-githooks": "^0.6.0",
+    "grunt-jscs": "^3.0.1",
+    "grunt-jsduck": "^1.0.1",
+    "less": "^3.8.0",
+    "lesshat": "^4.1.0",
+    "shelljs": "^0.8.2"
+  },
+  "homepage": "https://ckeditor.com",
+  "keywords": [
+    "ckeditor4",
+    "ckeditor",
+    "fckeditor",
+    "editor",
+    "wysiwyg",
+    "html",
+    "richtext",
+    "text",
+    "javascript"
+  ],
+  "license": "(GPL-2.0-or-later OR LGPL-2.1 OR MPL-1.1)",
+  "name": "ckeditor4-dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ckeditor/ckeditor4.git"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "version": "4.15.0"
+}
